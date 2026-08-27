@@ -7,10 +7,10 @@ const session = require('express-session')
 const fileUpload = require('express-fileupload')
 
 let conn = mysql.createConnection({
-    host:'localhost',
-    user:'root',
-    password:"root",
-    database:'alex'
+    host:'bv6kisunwi8bd7auylub-mysql.services.clever-cloud.com',
+    user:'uud1qh17zixol3eq',
+    password:"4q0yAf1ZNt6EkrAdfhxM",
+    database:'bv6kisunwi8bd7auylub'
 })
 router.use(express.json())
 
