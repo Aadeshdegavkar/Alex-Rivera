@@ -1,0 +1,293 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef2ff,#dbeafe,#f8fafc);
+}
+
+/* =====================
+   PAGE HEADER
+======================*/
+
+.page-header{
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+.page-header h1{
+    font-size:30px;
+    font-weight:700;
+    color:#222;
+}
+
+.page-header p{
+    color:#777;
+}
+
+.btn-primary{
+    border:none;
+    border-radius:12px;
+    padding:12px 25px;
+    background:linear-gradient(135deg,#6c63ff,#4f46e5);
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(108,99,255,.3);
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+}
+
+/* =====================
+   STAT CARD
+======================*/
+
+.stat-card{
+    position:relative;
+    background:rgba(255,255,255,.7);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:25px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+}
+
+.stat-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:5px;
+    background:linear-gradient(90deg,#6c63ff,#00d4ff);
+}
+
+.stat-icon{
+    width:70px;
+    height:70px;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    color:#fff;
+    margin-bottom:18px;
+}
+
+.bg-primary{
+    background:linear-gradient(135deg,#6c63ff,#4f46e5);
+}
+
+.bg-success{
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+}
+
+.bg-warning{
+    background:linear-gradient(135deg,#f59e0b,#d97706);
+}
+
+.bg-danger{
+    background:linear-gradient(135deg,#ef4444,#dc2626);
+}
+
+.bg-info{
+    background:linear-gradient(135deg,#06b6d4,#0284c7);
+}
+
+.stat-number{
+    font-size:34px;
+    font-weight:700;
+    color:#222;
+}
+
+.stat-label{
+    color:#666;
+    font-size:15px;
+}
+
+.stat-change{
+    margin-top:15px;
+    font-weight:600;
+}
+
+.positive{
+    color:#16a34a;
+}
+
+.negative{
+    color:#ef4444;
+}
+
+/* =====================
+   CARD
+======================*/
+
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card-header{
+    background:#fff;
+    border:none;
+    padding:20px;
+}
+
+.card-title{
+    font-size:20px;
+    font-weight:600;
+}
+
+.card-body{
+    background:#fff;
+}
+
+/* =====================
+   ACTIVITY
+======================*/
+
+.activity-item{
+    display:flex;
+    align-items:center;
+    padding:18px 22px;
+    border-bottom:1px solid #eee;
+    transition:.3s;
+}
+
+.activity-item:hover{
+    background:#f5f8ff;
+}
+
+.activity-icon{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:15px;
+    font-size:18px;
+}
+
+.activity-content p{
+    margin-bottom:3px;
+    font-size:15px;
+}
+
+.activity-content small{
+    color:#888;
+}
+
+/* =====================
+   MESSAGE
+======================*/
+
+.message-item{
+    display:flex;
+    align-items:center;
+    padding:18px;
+    border-bottom:1px solid #eee;
+    transition:.3s;
+}
+
+.message-item:hover{
+    background:#f8f9ff;
+}
+
+.message-avatar img{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    border:3px solid #6c63ff;
+}
+
+.message-content{
+    flex:1;
+    margin-left:15px;
+}
+
+.message-content h6{
+    font-weight:600;
+    margin-bottom:4px;
+}
+
+.message-content p{
+    font-size:14px;
+    color:#666;
+    margin-bottom:5px;
+}
+
+.message-content small{
+    color:#999;
+}
+
+.badge{
+    border-radius:20px;
+    padding:8px 12px;
+}
+
+/* =====================
+   CHART
+======================*/
+
+canvas{
+    width:100%!important;
+}
+
+/* =====================
+   SCROLLBAR
+======================*/
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#6c63ff;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ddd;
+}
+
+/* =====================
+   RESPONSIVE
+======================*/
+
+@media(max-width:768px){
+
+.page-header{
+    text-align:center;
+}
+
+.page-header{
+    flex-direction:column;
+}
+
+.btn-primary{
+    margin-top:15px;
+}
+
+.stat-card{
+    margin-bottom:20px;
+}
+
+}

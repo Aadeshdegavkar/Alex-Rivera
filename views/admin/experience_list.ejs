@@ -1,0 +1,50 @@
+<%- include('header.ejs'); %>
+
+            <!-- ===== DASHBOARD CONTENT ===== -->
+            <div class="page-content">
+                <div class="container-fluid">
+                    <!-- Page Header -->
+                    <div class="page-header d-flex justify-content-between align-items-center">
+                        <div>
+                            <h1 class="h3 mb-1">Experience List</h1>
+                            <p class="text-muted small mb-0">Welcome back, Admin! Here's your overview</p>
+                        </div>
+                         <button style="background-color: #6c63ff; color: white; padding: 5px; margin: 5px;
+                        border-radius: 5px; text-decoration: none; border: none;">
+                        <a href="/admin/experience_add" style="color: white;">Add Experience</a></button>
+                    </div>
+
+                   
+                    <!-- star cards  -->
+                     <div class="row g-4  ">
+                        <div class="col-12">
+                          <table border="1" class="table table-border">
+                            <tr>
+                                <th>Id</th>
+                                <th>Experience Year</th>
+                                <th>Experience Position</th>
+                                  <th>Experience Company</th>
+                                <th>Experience Description</th>
+                                <th>Actions</th>
+                            </tr>
+                            <% for(let i=0;i<experience.length;i++){ %>
+                            <tr>
+                                <td><%=i+1 %></td>
+                                <td><%=experience[i].exp_year %></td>
+                                <td><%=experience[i].exp_position %></td>
+                                <td><%=experience[i].exp_company %></td>
+                                <td><%=experience[i].exp_desc %></td>
+                                <td>
+                                    <a><button class="btn btn-warning"><i class="fa fa-pencil"></i></button></a>
+                                    <a><button class="btn btn-danger"><i class="fa fa-trash"></i></button></a>
+                                </td>
+                            </tr>
+                            <% }%>
+                          </table>
+                        </div>
+
+                     </div>
+                   
+                </div>
+            </div>
+          <%- include('footer.ejs'); %>
